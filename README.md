@@ -1,4 +1,4 @@
-# Geometría de los Mínimos Cuadrados Ordinarios (MCO) y Teorema FWL en ℝ³ 📊📐
+# Geometría de los Mínimos Cuadrados Ordinarios (MCO) y Teorema FWL en ℝ³ 
 
 Este repositorio contiene una aproximación didáctica y puramente geométrica a la estimación por Mínimos Cuadrados Ordinarios (MCO) y al **Teorema de Frisch-Waugh-Lovell (FWL)**, utilizando un espacio vectorial de tres dimensiones ($ℝ^3$) y visualizaciones interactivas en 3D. 
 
