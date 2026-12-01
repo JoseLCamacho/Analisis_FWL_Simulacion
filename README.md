@@ -6,7 +6,7 @@ A diferencia de los enfoques estadísticos tradicionales, este proyecto prescind
 
 ---
 
-## 🔬 Datos y Enfoque Metodológico
+##  Datos y Enfoque Metodológico
 
 Para poblar el espacio en $ℝ^3$, el script utiliza microdatos reales de la **Encuesta Nacional de Calidad de Vida (ENCV)** aplicada en el departamento del **Valle del Cauca, Colombia**.
 
@@ -19,7 +19,7 @@ Para poblar el espacio en $ℝ^3$, el script utiliza microdatos reales de la **E
 
 ---
 
-## 🛠️ Estructura del Proyecto e Intuición Analítica
+##  Estructura del Proyecto e Intuición Analítica
 
 El código está estructurado en módulos secuenciales dentro del reporte dinámico (`FWL_Simulacion.Rmd`):
 
@@ -34,7 +34,7 @@ El código está estructurado en módulos secuenciales dentro del reporte dinám
 
 ---
 
-## 💻 Requisitos y Tecnologías Utilizadas
+##  Requisitos y Tecnologías Utilizadas
 
 Para interactuar con el modelo y renderizar el reporte HTML con el tema *Darkly*, es necesario contar con un entorno de R con las siguientes especificaciones:
 
